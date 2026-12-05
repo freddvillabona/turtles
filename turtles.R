@@ -74,5 +74,5 @@ turtle_do(Fleur(150,5,25))
 #turtle
 turtle_init ()
 
-#turtle outdoor
+#turtle outdoor logo_exterior
 turtle_do(Fleur(150,6,20) )
