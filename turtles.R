@@ -1,4 +1,5 @@
 
+
 library("TurtleGraphics")
 library("TurtleGraphics")
 
@@ -35,7 +36,7 @@ Fleur <-function(n,c){
 
 turtle_init()
 
-turtle_do(Fleur(100,35))
+turtle_do(Fleur(180,30))
 
 
 Fleur <- function(n , c) {
